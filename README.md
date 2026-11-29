@@ -273,7 +273,7 @@ Berkas `model_panel_surya.keras` dan `konfigurasi_panel_surya.json` dihasilkan s
 
 ## 10. Hasil Praktikum
 
-Bagian ini diisi setelah notebook dijalankan. Hasil dapat berbeda antar peserta dan antar runtime.
+Bagian ini diisi setelah notebook dijalankan. 
 
 **Kartu eksperimen:** _(isi)_
 
@@ -309,6 +309,6 @@ Citra dataset berlisensi **CC BY-NC-SA 4.0** dan digunakan untuk keperluan eduka
 |---|---|
 | Penyelenggara | Aslabkom ITPLN |
 | Pemateri | Ir. Pristian Dwi Putra, ST., MT. |
-| Peserta | NAMA LENGKAP ([@USERNAME](https://github.com/USERNAME)) |
+| Peserta | TRISTA YOSEVA SITORUS ([@tristayoseva-cpp](https://github.com/tristayoseva-cpp)) | 
 
 Kerangka materi praktikum berasal dari Workshop ASLABKOM 2026. Isian, hasil, dan catatan pada repositori ini merupakan pekerjaan peserta.
